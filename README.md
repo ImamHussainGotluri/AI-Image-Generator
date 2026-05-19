@@ -62,5 +62,3 @@ Contributions are welcome! Feel free to open an issue or submit a pull request.
 5. Open a Pull Request
 
 This project is open source. Feel free to use and modify it.
-
-Made with ❤️ and AI
