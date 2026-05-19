@@ -2,9 +2,8 @@ AI Image Generator
 
 A full-stack web application that generates stunning images from text prompts using AI. Built with a React frontend and Node.js backend, deployed on Vercel.
 
-## 🚀 Live Demo
-
-🔗 [ai-image-generator-fawn-gamma.vercel.app](https://ai-image-generator-fawn-gamma.vercel.app)
+## Live Demo : https://ai-image-generator-2-3a6x.onrender.com
+## Backend URL: https://ai-image-generator-1-1wdm.onrender.com
 
   Features:
   
